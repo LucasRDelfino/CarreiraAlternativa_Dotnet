@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\CareerBotAPI_full.props" />
+</Project>
